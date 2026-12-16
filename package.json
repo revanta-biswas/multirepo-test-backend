@@ -1,0 +1,7 @@
+{
+  "name": "demo-backend",
+  "version": "1.0.0",
+  "description": "Sample invoice API (no dependencies)",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node --test" }
+}
