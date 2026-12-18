@@ -1,0 +1,13 @@
+version: 1
+generated_at: 2026-12-18
+team_size: 2
+
+shared_files:
+  - src/server.js
+
+stories:
+  - id: "1.1"
+    title: Backend rejects invalid invoice line values
+    tracker_id: "8"
+    requires: []
+    enables: []
